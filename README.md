@@ -31,7 +31,7 @@ I combine business understanding with technical capabilities to develop analytic
 
 ## Featured Projects
 
-### End-to-End Manufacturing Analytics & Business Intelligence Solution
+###[End-to-End Manufacturing Analytics & Business Intelligence Solution](https://github.com/Bhavesh-Git-Hub/manufacturing-analytics-bi)
 
 A comprehensive analytics portfolio project integrating manufacturing operations, financial performance and business intelligence using synthetic business data.
 
