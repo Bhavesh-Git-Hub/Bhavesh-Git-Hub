@@ -52,7 +52,7 @@ Executive Performance, Sales, Customer Segmentation, Production, Material Consum
 
 **Technology Stack:** MySQL, Python, Pandas, Power BI, DAX
 
-*Project repository publication in progress.*
+**[Explore the Complete Project, Dashboards and Case Study](https://github.com/Bhavesh-Git-Hub/manufacturing-analytics-bi)**
 
 ### [Customer Segmentation Analysis](https://github.com/Bhavesh-Git-Hub/customer-segmentation-analysis)
 
